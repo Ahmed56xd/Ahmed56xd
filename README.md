@@ -1,4 +1,4 @@
-# 💫 About Me:
+ About Me:
 I’m currently working on strengthening programming fundamentals and solving problems using C, C++, Java, and Python.<br><br>I’m looking to collaborate on programming projects and problem-solving repositories that focus on real-world logic and fundamentals.<br><br>I’m looking for help with improving problem-solving skills, data structures, and writing clean, efficient code.<br><br>I’m currently learning advanced programming concepts, data structures, algorithms, and aptitude for campus placements.<br><br>Ask me about C, C++, Java, Python basics, problem-solving approaches, and programming fundamentals.<br><br>Fun fact: I believe consistency and disciplined practice are the keys to becoming a strong programmer.
 
 
